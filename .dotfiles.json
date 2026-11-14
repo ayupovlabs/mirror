@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "files": {
+    ".tmux.conf": {
+      "source": "/home/devil/.tmux.conf",
+      "base": "1867e7a586f7edad379e4182932fcea77058b5eb0ffea4cb7da7f765fc048b5b"
+    },
+    ".zshrc": {
+      "source": "/home/devil/.zshrc",
+      "base": "e36fe1b7a878e4a6f82bd7bd5697bde9e835f8ab00283dfdd5a06ef21f0d2c11"
+    },
+    "alacritty.toml": {
+      "source": "/home/devil/.config/alacritty/alacritty.toml",
+      "base": "3c3edcb9429816daf8e5a761f82a4bdda81548154ed7018388b3f325fc10d217"
+    }
+  }
+}

@@ -1,0 +1,46 @@
+
+# Maximum strictness
+preset = "all"
+
+# Python version
+python-version = "3.13"
+
+# Project layout
+project-includes = ["src", "tests"]
+project-excludes = [
+    "**/__pycache__",
+    "**/.venv",
+    "**/venv",
+    "**/build",
+    "**/dist",
+    "**/.tox",
+    "**/.mypy_cache",
+    "**/.pytest_cache",
+    "**/.ruff_cache",
+    "**/node_modules",
+]
+
+# Import resolution
+search-path = ["src"]
+
+# Analyze function bodies even without annotations
+check-unannotated-defs = true
+
+# Infer return types where possible
+infer-return-types = "checked"
+
+# Do not silently accept permissive ignore directives
+permissive-ignores = false
+
+# Strict callable compatibility
+strict-callable-subtyping = true
+
+# Treat uppercase constants as final
+treat-all-caps-as-final = true
+
+# Show even low-severity diagnostics
+#min-severity = "hint"
+
+# Fail CI on warnings as well as errors
+# hint-level diagnostics are also included by min-severity
+

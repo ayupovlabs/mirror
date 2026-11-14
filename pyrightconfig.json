@@ -1,0 +1,99 @@
+
+{
+  "$schema": "https://raw.githubusercontent.com/DetachHead/basedpyright/main/packages/vscode-pyright/schemas/pyrightconfig.schema.json",
+
+  "include": [
+    "src",
+    "tests"
+  ],
+
+  "exclude": [
+    "**/__pycache__",
+    "**/.venv",
+    "**/venv",
+    "**/build",
+    "**/dist",
+    "**/.tox",
+    "**/.pytest_cache",
+    "**/.ruff_cache",
+    "**/node_modules"
+  ],
+
+  "pythonVersion": "3.13",
+  "pythonPlatform": "All",
+
+  "typeCheckingMode": "all",
+  "failOnWarnings": true,
+
+  "strictListInference": true,
+  "strictSetInference": true,
+  "strictDictionaryInference": true,
+  "strictParameterNoneValue": true,
+  "strictGenericNarrowing": true,
+
+  "analyzeUnannotatedFunctions": true,
+  "deprecateTypingAliases": true,
+
+  "reportAny": "error",
+  "reportExplicitAny": "error",
+  "reportImplicitAny": "error",
+  "reportUnknownArgumentType": "error",
+  "reportUnknownLambdaType": "error",
+  "reportUnknownMemberType": "error",
+  "reportUnknownParameterType": "error",
+  "reportUnknownVariableType": "error",
+  "reportMissingParameterType": "error",
+  "reportMissingTypeArgument": "error",
+  "reportMissingTypeStubs": "error",
+
+  "reportUnusedImport": "error",
+  "reportUnusedVariable": "error",
+  "reportUnusedClass": "error",
+  "reportUnusedFunction": "error",
+  "reportUnreachable": "error",
+
+  "reportImplicitOverride": "error",
+  "reportIncompatibleMethodOverride": "error",
+  "reportIncompatibleVariableOverride": "error",
+  "reportInvalidTypeVarUse": "error",
+  "reportUntypedBaseClass": "error",
+
+  "reportMissingImports": "error",
+  "reportMissingModuleSource": "error",
+  "reportPrivateImportUsage": "error",
+  "reportPrivateUsage": "error",
+
+  "reportCallInDefaultInitializer": "error",
+  "reportConstantRedefinition": "error",
+  "reportDeprecated": "error",
+  "reportDuplicateImport": "error",
+  "reportFunctionMemberAccess": "error",
+  "reportGeneralTypeIssues": "error",
+  "reportInconsistentConstructor": "error",
+  "reportInvalidStringEscapeSequence": "error",
+  "reportInvalidTypeForm": "error",
+  "reportMatchNotExhaustive": "error",
+  "reportOptionalCall": "error",
+  "reportOptionalContextManager": "error",
+  "reportOptionalIterable": "error",
+  "reportOptionalMemberAccess": "error",
+  "reportOptionalOperand": "error",
+  "reportOptionalSubscript": "error",
+  "reportOverlappingOverload": "error",
+  "reportPossiblyUnboundVariable": "error",
+  "reportPropertyTypeMismatch": "error",
+  "reportShadowedImports": "error",
+  "reportTypeCommentUsage": "error",
+  "reportUninitializedInstanceVariable": "error",
+  "reportUnknownParameterType": "error",
+  "reportUntypedNamedTuple": "error",
+  "reportUnnecessaryCast": "error",
+  "reportUnnecessaryComparison": "error",
+  "reportUnnecessaryContains": "error",
+  "reportUnnecessaryIsInstance": "error",
+  "reportUnsupportedDunderAll": "error",
+
+  "enableTypeIgnoreComments": false,
+  "enableReachabilityAnalysis": true,
+  "strictGenericNarrowing": true
+}

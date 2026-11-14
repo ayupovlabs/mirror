@@ -1,0 +1,220 @@
+
+# ==================================================
+# ALACRITTY — TOKYO NIGHT
+# Конфигурация терминала
+# ==================================================
+
+# ------------------------------
+# ОБЩИЕ НАСТРОЙКИ
+# ------------------------------
+
+[general]
+
+# Автоматически применять изменения конфигурации
+live_config_reload = true
+
+
+# ------------------------------
+# ОКНО ТЕРМИНАЛА
+# ------------------------------
+
+[window]
+
+# Начальный размер окна в столбцах и строках
+dimensions = { columns = 120, lines = 35 }
+
+# Внутренние отступы текста
+padding = { x = 14, y = 12 }
+
+# Автоматически подстраивать отступы
+dynamic_padding = true
+
+# Полноценная рамка окна с заголовком и кнопками
+decorations = "Full"
+
+# Прозрачность окна (1.0 — полностью непрозрачное)
+opacity = 0.94
+
+# Размытие фона за прозрачным окном
+blur = true
+
+# Запуск в развёрнутом окне, не в полноэкранном режиме
+startup_mode = "Maximized"
+
+# Заголовок окна
+title = "Alacritty — Tokyo Night"
+
+
+# ------------------------------
+# ПРОКРУТКА
+# ------------------------------
+
+[scrolling]
+
+# Количество строк в истории терминала
+history = 10000
+
+# Скорость прокрутки колёсиком мыши
+multiplier = 3
+
+
+# ------------------------------
+# ШРИФТ
+# ------------------------------
+
+[font]
+
+# Основной шрифт
+normal = { family = "JetBrains Mono", style = "Regular" }
+
+# Жирный шрифт
+bold = { family = "JetBrains Mono", style = "Bold" }
+
+# Курсивный шрифт
+italic = { family = "JetBrains Mono", style = "Italic" }
+
+# Размер шрифта
+size = 12.5
+
+
+# ------------------------------
+# КУРСОР
+# ------------------------------
+
+[cursor]
+
+# Форма курсора: Beam — вертикальная линия
+# Мигающий курсор включён
+style = { shape = "Beam", blinking = "On" }
+
+# Интервал мигания в миллисекундах
+blink_interval = 550
+
+# Показывать контур курсора, когда окно неактивно
+unfocused_hollow = true
+
+
+# ------------------------------
+# ВЫДЕЛЕНИЕ ТЕКСТА
+# ------------------------------
+
+[selection]
+
+# Автоматически копировать выделенный текст в буфер обмена
+save_to_clipboard = true
+
+
+# ------------------------------
+# МЫШЬ
+# ------------------------------
+
+[mouse]
+
+# Скрывать курсор мыши при вводе текста
+hide_when_typing = true
+
+
+# ------------------------------
+# ЦВЕТОВАЯ ТЕМА TOKYO NIGHT
+# ------------------------------
+
+# Основные цвета терминала
+[colors.primary]
+
+background = "#1a1b26"
+foreground = "#c0caf5"
+dim_foreground = "#565f89"
+bright_foreground = "#c0caf5"
+
+
+# Цвет курсора
+[colors.cursor]
+
+text = "#1a1b26"
+cursor = "#7aa2f7"
+
+
+# Цвет выделенного текста
+[colors.selection]
+
+text = "#c0caf5"
+background = "#33467c"
+
+
+# Стандартная палитра цветов
+[colors.normal]
+
+black = "#15161e"
+red = "#f7768e"
+green = "#9ece6a"
+yellow = "#e0af68"
+blue = "#7aa2f7"
+magenta = "#bb9af7"
+cyan = "#7dcfff"
+white = "#a9b1d6"
+
+
+# Яркая палитра цветов
+[colors.bright]
+
+black = "#414868"
+red = "#f7768e"
+green = "#9ece6a"
+yellow = "#e0af68"
+blue = "#7aa2f7"
+magenta = "#bb9af7"
+cyan = "#7dcfff"
+white = "#c0caf5"
+
+
+# ------------------------------
+# ГОРЯЧИЕ КЛАВИШИ
+# ------------------------------
+
+[keyboard]
+
+bindings = [
+
+  # Ctrl + Tab — переключение вкладок Tmux
+  { key = "Tab", mods = "Control", chars = "\u001B[27;5;9~" },
+
+  # Ctrl + Shift + N — новое окно Alacritty
+  { key = "N", mods = "Control|Shift", action = "CreateNewWindow" },
+
+  # Ctrl + плюс — увеличить шрифт
+  { key = "Equals", mods = "Control", action = "IncreaseFontSize" },
+
+  # Ctrl + минус — уменьшить шрифт
+  { key = "Minus", mods = "Control", action = "DecreaseFontSize" },
+
+  # Ctrl + 0 — вернуть исходный размер шрифта
+  { key = "Key0", mods = "Control", action = "ResetFontSize" },
+
+  # Ctrl + Shift + V — вставить текст
+  { key = "V", mods = "Control|Shift", action = "Paste" },
+
+  # Ctrl + Shift + C — скопировать текст
+  { key = "C", mods = "Control|Shift", action = "Copy" },
+
+  # F11 — переключить полноэкранный режим
+  { key = "F11", action = "ToggleFullscreen" }
+
+]
+
+
+# ------------------------------
+# ЗАПУСК SHELL И TMUX
+# ------------------------------
+
+[terminal]
+
+# При запуске Alacritty:
+# 1. Запускается Zsh
+# 2. Запускается или подключается сессия Tmux
+# 3. Используется сессия с именем main
+
+shell = {
+  program = "/usr/bin/zsh",
+  args = ["-lc", "tmux new-session -A -s main"]
+}
+
